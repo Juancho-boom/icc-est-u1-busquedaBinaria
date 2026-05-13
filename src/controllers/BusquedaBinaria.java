@@ -42,6 +42,11 @@ public class BusquedaBinaria {
     }
 
     public Product findProductByStockN(Product[] products, int clave) {
+        int index = findProductByStock(products, clave);
+        
+        if (index != -1) {
+            return products[index];
+        }
         return null;
     }
 }
